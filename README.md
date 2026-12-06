@@ -149,3 +149,9 @@ Whether you have an idea, a business challenge, or an opportunity to collaborate
 ---
 
 \<p align="center">   \<strong>VEXLO\</strong>   \<br/>   \<em>Designing Intelligent Growth Systems.\</em>   \<br/>\<br/>   Building technology that moves businesses forward.   \<br/>\<br/>   © Vexlo. All rights reserved. \</p>
+
+Vexlo-hq/
+│
+└── .github/
+    └── profile/
+        └── README.md
