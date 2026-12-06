@@ -1,12 +1,24 @@
 # VEXLO | Intelligent Growth. Engineered.
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=25&pause=1000&color=635BFF&center=true&vCenter=true&width=700&lines=Building+Intelligent+Growth+Systems;AI+Automation+%7C+AI+Agents+%7C+Digital+Innovation;Turning+Ideas+Into+Scalable+Solutions](https://readme-typing-svg.demolab.com?font=Inter\&weight=600\&size=25\&pause=1000\&color=635BFF\&center=true\&vCenter=true\&width=700\&lines=Building+Intelligent+Growth+Systems;AI+Automation+%7C+AI+Agents+%7C+Digital+Innovation;Turning+Ideas+Into+Scalable+Solutions)" alt="Vexlo introduction" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=25&pause=1000&color=635BFF&center=true&vCenter=true&width=700&lines=Building+Intelligent+Growth+Systems;AI+Automation+%7C+AI+Agents+%7C+Digital+Innovation;Turning+Ideas+Into+Scalable+Solutions" alt="Vexlo introduction" />
+</p>
 
-\<p align="center">   \<strong>AI-Powered Growth & Automation Company\</strong>   \<br/>   Designing intelligent systems that help businesses innovate, automate, and scale. \</p>
+<p align="center">
+  <strong>AI-Powered Growth &amp; Automation Company</strong><br />
+  Designing intelligent systems that help businesses innovate, automate, and scale.
+</p>
 
-\<p align="center">   \<a href="[https://vexlo.in](https://vexlo.in)">     \<img src="[https://img.shields.io/badge/Website-vexlo.in-635BFF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-vexlo.in-635BFF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Website"/>   \</a>   \<a href="mailto\:info\@vexlo.in">     \<img src="[https://img.shields.io/badge/Contact-Get%20in%20Touch-111827?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Contact-Get%20in%20Touch-111827?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Contact"/>   \</a>   \<img src="[https://img.shields.io/badge/Focus-AI%20%26%20Automation-0EA5E9?style=for-the-badge](https://img.shields.io/badge/Focus-AI%20%26%20Automation-0EA5E9?style=for-the-badge)" alt="AI and Automation"/>   \<img src="[https://img.shields.io/badge/Innovation-Business%20Growth-10B981?style=for-the-badge](https://img.shields.io/badge/Innovation-Business%20Growth-10B981?style=for-the-badge)" alt="Business Growth"/> \</p>
+<p align="center">
+  <a href="https://vexlo.in">
+    <img src="https://img.shields.io/badge/Website-vexlo.in-635BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: vexlo.in" />
+  </a>
+  <a href="mailto:info@vexlo.in">
+    <img src="https://img.shields.io/badge/Contact-Get%20in%20Touch-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Vexlo" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Automation-0EA5E9?style=for-the-badge" alt="AI and automation" />
+  <img src="https://img.shields.io/badge/Innovation-Business%20Growth-10B981?style=for-the-badge" alt="Business growth" />
+</p>
 
 ---
 
@@ -78,13 +90,13 @@ We believe the next generation of successful businesses will be built through th
 
 ## 💡 Our Approach
 
-| Principle        | What It Means                                                       |
-| ---------------- | ------------------------------------------------------------------- |
-| Innovation First | Exploring practical applications of emerging technologies.          |
-| Intelligence     | Building AI-powered systems that solve real problems.               |
-| Automation       | Reducing repetitive tasks and operational complexity.               |
-| Scalability      | Designing solutions that can evolve with business needs.            |
-| Impact           | Prioritizing measurable business value over unnecessary complexity. |
+| Principle | What It Means |
+| --- | --- |
+| Innovation First | Exploring practical applications of emerging technologies. |
+| Intelligence | Building AI-powered systems that solve real problems. |
+| Automation | Reducing repetitive tasks and operational complexity. |
+| Scalability | Designing solutions that can evolve with business needs. |
+| Impact | Prioritizing measurable business value over unnecessary complexity. |
 
 ---
 
@@ -92,7 +104,14 @@ We believe the next generation of successful businesses will be built through th
 
 We explore and work with modern technologies across the software and AI ecosystem.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-Technology-635BFF?style=flat-square&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial%20Intelligence-Technology-635BFF?style=flat-square\&logo=openai\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Automation-Workflows-0EA5E9?style=flat-square](https://img.shields.io/badge/Automation-Workflows-0EA5E9?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/Cloud-Computing-4285F4?style=flat-square&logo=googlecloud&logoColor=white](https://img.shields.io/badge/Cloud-Computing-4285F4?style=flat-square\&logo=googlecloud\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Web-Development-2563EB?style=flat-square&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Web-Development-2563EB?style=flat-square\&logo=googlechrome\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Data-Analytics-10B981?style=flat-square](https://img.shields.io/badge/Data-Analytics-10B981?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/API-Integrations-111827?style=flat-square](https://img.shields.io/badge/API-Integrations-111827?style=flat-square)"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-Technology-635BFF?style=flat-square&logo=openai&logoColor=white" alt="Artificial intelligence" />
+  <img src="https://img.shields.io/badge/Automation-Workflows-0EA5E9?style=flat-square" alt="Automation workflows" />
+  <img src="https://img.shields.io/badge/Cloud-Computing-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud computing" />
+  <img src="https://img.shields.io/badge/Web-Development-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Web development" />
+  <img src="https://img.shields.io/badge/Data-Analytics-10B981?style=flat-square" alt="Data analytics" />
+  <img src="https://img.shields.io/badge/API-Integrations-111827?style=flat-square" alt="API integrations" />
+</p>
 
 Our technology choices are driven by project requirements, performance, reliability, maintainability, and long-term scalability.
 
@@ -140,18 +159,24 @@ Whether you have an idea, a business challenge, or an opportunity to collaborate
 
 ## 📬 Get in Touch
 
-\<p align="center">   \<a href="[https://vexlo.in](https://vexlo.in)">     \<img src="[https://img.shields.io/badge/Official%20Website-vexlo.in-635BFF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Official%20Website-vexlo.in-635BFF?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>   \</a>   \<a href="mailto\:info\@vexlo.in">     \<img src="[https://img.shields.io/badge/Business%20Inquiries-info@vexlo.in-111827?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Business%20Inquiries-info@vexlo.in-111827?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <a href="https://vexlo.in">
+    <img src="https://img.shields.io/badge/Official%20Website-vexlo.in-635BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official website: vexlo.in" />
+  </a>
+  <a href="mailto:info@vexlo.in">
+    <img src="https://img.shields.io/badge/Business%20Inquiries-info@vexlo.in-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Business inquiries: info@vexlo.in" />
+  </a>
+</p>
 
-**Website:** [https://vexlo.in](https://vexlo.in)
+**Website:** [vexlo.in](https://vexlo.in)
 
-**Business Inquiries:** [info@vexlo.in](mailto\:info@vexlo.in)
+**Business Inquiries:** [info@vexlo.in](mailto:info@vexlo.in)
 
 ---
 
-\<p align="center">   \<strong>VEXLO\</strong>   \<br/>   \<em>Designing Intelligent Growth Systems.\</em>   \<br/>\<br/>   Building technology that moves businesses forward.   \<br/>\<br/>   © Vexlo. All rights reserved. \</p>
-
-Vexlo-hq/
-│
-└── .github/
-    └── profile/
-        └── README.md
+<p align="center">
+  <strong>VEXLO</strong><br />
+  <em>Designing Intelligent Growth Systems.</em><br /><br />
+  Building technology that moves businesses forward.<br /><br />
+  © Vexlo. All rights reserved.
+</p>
